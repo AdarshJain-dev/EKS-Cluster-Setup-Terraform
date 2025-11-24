@@ -1,0 +1,5 @@
+aws_region      = "ap-south-1"
+project_name    = "my-prod-platform"
+env             = "prod"
+cluster_name    = "my-prod-eks"
+cluster_version = "1.34"
